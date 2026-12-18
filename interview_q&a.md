@@ -1,15 +1,3 @@
-Absolutely, Jay! Let's prepare Terraform with AWS interview questions and detailed, easy-to-understand answers, covering junior, intermediate, and senior DevOps positions.
-
-I'll focus on the questions that are especially useful for real production projects, including:
-
-Terraform fundamentals and commands
-Variables, modules, count, and for_each
-AWS VPC, EC2, S3, and Auto Scaling Groups
-Terraform state and state locking
-Jenkins CI/CD integration
-Production troubleshooting and scenario-based questions
-
-Each answer will explain the concept, how it works, and what you can tell an interviewer.
 
 PART 1: Terraform Basic Interview Questions
 1. What is Terraform, and why do DevOps engineers use it?
